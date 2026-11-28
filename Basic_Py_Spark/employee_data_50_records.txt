@@ -1,0 +1,52 @@
+emp_id name    salary loc
+      1manish    20000india
+      2hari       5000UK
+      3rahul     10000india
+      4nil       20000india
+      5sai       24000UK
+      6neha      17000UK
+      7priya     28000india
+      8amit      32000india
+      9rohan     15000USA
+    10kiran      22000india
+    11pooja      26000UK
+    12arjun      35000USA
+    13Sneha      18000india
+    14vikas      29000india
+    15anita      21000UK
+    16suresh     40000india
+    17meera      31000USA
+    18karan      27000india
+    19divya      23000UK
+    20raj        19000india
+    21simran     33000USA
+    22akash      16000india
+    23isha       25000UK
+    24varun      37000india
+    25kavya      30000USA
+    26rohit      14000india
+    27nisha      27500UK
+    28deepak     42000india
+    29tanvi      19500USA
+    30sanjay     22500india
+    31riya       34000UK
+    32mohit      28500india
+    33pallavi    31500USA
+    34ajay       20500india
+    35komal      24500UK
+    36rahul      39000india
+    37swati      26500USA
+    38nilesh     17500india
+    39shreya     36000UK
+    40dev        41000india
+    41sonal      29500USA
+    42pranav     18500india
+    43aarti      25500UK
+    44girish     38000india
+    45maya       30500USA
+    46om         12500india
+    47tejas      33500UK
+    48payal      21500india
+    49harsh      44500USA
+    50vaishnavi 27500india
+
